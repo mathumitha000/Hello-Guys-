@@ -1,2 +1,7 @@
-# Hello-Guys-
-This is my first github project 
+echo "# Ai-chatbot" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/mathumitha000/Ai-chatbot.git
+git push -u origin main
